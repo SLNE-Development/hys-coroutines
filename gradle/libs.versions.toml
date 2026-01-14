@@ -1,0 +1,11 @@
+[versions]
+kotlin-jvm = "2.3.0"
+kotlin-coroutines = "1.10.2"
+shadow = "9.3.1"
+
+[libraries]
+kotlin-coroutines = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-core", version.ref = "kotlin-coroutines" }
+
+[plugins]
+kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin-jvm" }
+shadow = { id = "com.gradleup.shadow", version.ref = "shadow" }
